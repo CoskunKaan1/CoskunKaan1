@@ -1,74 +1,109 @@
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=3895D3&center=true&vCenter=true&width=435&lines=Hello,+I'm+Kaan+Coskun!+%F0%9F%91%8B;Marmara+University+CE+Student;Teknofest+Competitor+%F0%9F%9A%80;Embedded+Systems+%26+Computer+Vision" alt="Typing SVG" />
-  </a>
-</div>
 
-<div align="center">
-  <h3>🚀 Teknofest Competitor | Embedded Systems | Computer Vision</h3>
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3895D3,100:1e2327&height=200&section=header&text=Kaan%20Coşkun&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Engineering%20Student%20@%20Marmara%20University&descAlignY=55&descSize=18" width="100%"/>
 
----
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=1000&color=3895D3&center=true&vCenter=true&width=550&lines=Teknofest+Air+Defense+Competitor+%F0%9F%9A%80;SAP+ABAP+%26+Fiori+Developer+%F0%9F%92%BB;Embedded+Systems+%26+Computer+Vision+%F0%9F%A4%96;Turning+Problems+Into+Working+Code+%E2%9A%A1" alt="Typing SVG" />
 
-### 👨‍💻 About Me
-I'm a Computer Engineering student at **Marmara University**, passionate about **Image Processing**, **Embedded Systems**, and **Object-Oriented Programming (OOP)**. I love turning complex problems into working code.
-
-- 🔭 Recently completed a **Car Rental Management System** using **Python (PyQt5)**.
-- 🌱 Preparing for the **Teknofest Air Defense Competition**, focusing on **YOLO & Computer Vision**.
-- 💡 Built a **Disease/Patient Monitoring System** in **Java** with a friend.
-- ⚡ **Fun fact:** I enjoy building **Arduino** & **Computer Vision** projects in my free time!
-
----
-
-### 📌 Featured Projects
-- 🚗 [**car-rental-app**](https://github.com/CoskunKaan1/car-rental-app) — Car rental management system built with Python (PyQt5)
-- 💰 [**kcm-accounting-software**](https://github.com/CoskunKaan1/kcm-accounting-software) — Accounting software written in Python
-- 🏥 [**disease-management-system**](https://github.com/CoskunKaan1/disease-management-system) — Patient/disease tracking system in Java
-- 🎮 [**platform-game**](https://github.com/CoskunKaan1/platform-game) — Platform game built with Assembly (Emu8086)
-- 🀄 [**Basic-Online-Okey-Game**](https://github.com/CoskunKaan1/Basic-Online-Okey-Game) — 4-player Okey game in Python
-
----
-
-### 🛠️ Languages and Tools
-<div align="center">
-
-| **Programming Languages** | **Embedded & AI** | **Tools** |
-|:---:|:---:|:---:|
-| <img src="https://skillicons.dev/icons?i=python,java,cpp,c,abap" width="250" /> | <img src="https://skillicons.dev/icons?i=arduino,opencv,pytorch" width="200" /> | <img src="https://skillicons.dev/icons?i=git,vscode,idea,ps" width="250" /> |
-
-</div>
-
----
-
-### 📊 GitHub Stats
-<div align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api?username=CoskunKaan1&show_icons=true&locale=en&theme=tokyonight&hide_border=true" alt="CoskunKaan1 GitHub Stats" height="180" />
-  </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=CoskunKaan1&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" alt="CoskunKaan1 Top Languages" height="180" />
-  </a>
-</div>
 <br>
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=CoskunKaan1&theme=tokyonight&no-frame=true&margin-w=15" alt="CoskunKaan1 Trophies" />
-  </a>
-  <br><br>
-  <img src="https://komarev.com/ghpvc/?username=CoskunKaan1&label=Profile%20Views&color=0e75b6&style=flat-square" alt="CoskunKaan1 Profile Views" />
+
+![Profile Views](https://komarev.com/ghpvc/?username=CoskunKaan1&label=Profile%20Views&color=3895D3&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/CoskunKaan1?label=Followers&style=for-the-badge&color=3895D3)
+![Stars](https://img.shields.io/github/stars/CoskunKaan1?label=Stars&style=for-the-badge&color=3895D3)
+
 </div>
 
----
+<br>
 
-### 📫 Connect with Me
+## 👨‍💻 About Me
+
+```yaml
+kaan_coskun:
+  university: "Marmara University - Computer Engineering"
+  location: "Turkey 🇹🇷"
+  focus: ["Image Processing", "Embedded Systems", "OOP", "SAP ABAP & Fiori"]
+  currently_building: "Car Rental Management System (Python/PyQt5)"
+  preparing_for: "Teknofest Air Defense Competition — YOLO & Computer Vision"
+  side_projects: "Arduino & Computer Vision experiments"
+  fun_fact: "I enjoy bridging enterprise SAP development with embedded/AI projects"
+```
+
+<br>
+
+## 🛠️ Tech Stack
+
 <div align="center">
-  <a href="mailto:kaancoskun5038@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/kaan-co%C5%9Fkun-514233318/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.instagram.com/kaancskn32/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
+
+**Languages**
+<br>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,c" height="45"/>
+
+**SAP & Enterprise**
+<br>
+<img src="https://img.shields.io/badge/ABAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white"/>
+<img src="https://img.shields.io/badge/SAP%20Fiori-003366?style=for-the-badge&logo=sap&logoColor=white"/>
+<img src="https://img.shields.io/badge/SAPUI5-0FAAFF?style=for-the-badge&logo=sap&logoColor=white"/>
+
+**Embedded & AI**
+<br>
+<img src="https://skillicons.dev/icons?i=arduino,opencv,pytorch" height="45"/>
+
+**Tools**
+<br>
+<img src="https://skillicons.dev/icons?i=git,vscode,idea,ps" height="45"/>
+
 </div>
+
+<br>
+
+## 📌 Featured Projects
+
+<div align="center">
+
+| Project | Description | Stack |
+|---|---|---|
+| 🚗 [**car-rental-app**](https://github.com/CoskunKaan1/car-rental-app) | Car rental management system with a desktop GUI | `Python` `PyQt5` |
+| 💰 [**kcm-accounting-software**](https://github.com/CoskunKaan1/kcm-accounting-software) | Accounting software for small businesses | `Python` |
+| 🏥 [**disease-management-system**](https://github.com/CoskunKaan1/disease-management-system) | Patient/disease tracking system | `Java` |
+| 🎮 [**platform-game**](https://github.com/CoskunKaan1/platform-game) | Platform game built from scratch | `Assembly` `Emu8086` |
+| 🀄 [**Basic-Online-Okey-Game**](https://github.com/CoskunKaan1/Basic-Online-Okey-Game) | 4-player online Okey game | `Python` |
+
+</div>
+
+<br>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=CoskunKaan1&show_icons=true&locale=en&theme=tokyonight&hide_border=true&count_private=true" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CoskunKaan1&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+
+<br>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=CoskunKaan1&theme=tokyonight&hide_border=true" height="180"/>
+
+<br><br>
+
+<img src="https://github-profile-trophy.vercel.app/?username=CoskunKaan1&theme=tokyonight&no-frame=true&margin-w=15&column=7" alt="CoskunKaan1 Trophies"/>
+
+</div>
+
+<br>
+
+## 📫 Connect with Me
+
+<div align="center">
+
+<a href="mailto:kaancoskun5038@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/kaan-co%C5%9Fkun-514233318/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://www.instagram.com/kaancskn32/" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e2327,100:3895D3&height=100&section=footer" width="100%"/>
