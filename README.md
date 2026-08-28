@@ -27,7 +27,7 @@ I am a passionate developer interested in **Image Processing**, **Embedded Syste
 
 | **Programming Languages** | **Embedded & AI** | **Tools** |
 |:---:|:---:|:---:|
-| <img src="https://skillicons.dev/icons?i=python,java,cpp,c" width="250" /> | <img src="https://skillicons.dev/icons?i=arduino,opencv,pytorch" width="200" /> | <img src="https://skillicons.dev/icons?i=git,vscode,idea,ps" width="250" /> |
+| <img src="https://skillicons.dev/icons?i=python,java,cpp,c,abap" width="250" /> | <img src="https://skillicons.dev/icons?i=arduino,opencv,pytorch" width="200" /> | <img src="https://skillicons.dev/icons?i=git,vscode,idea,ps" width="250" /> |
 
 </div>
 
