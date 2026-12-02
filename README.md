@@ -20,10 +20,10 @@
 kaan_coskun:
   university: "Marmara University - Computer Engineering"
   location: "Turkey 🇹🇷"
-  focus: ["Image Processing", "Embedded Systems", "OOP", "SAP ABAP & Fiori"]
-  currently_building: "Car Rental Management System (Python/PyQt5)"
+  focus: ["SAP ABAP & OData/Fiori", "Desktop & Backend Engineering", "Embedded Systems", "Computer Vision"]
+  currently_building: "Enterprise SAP ABAP/Fiori solutions & Python/Java desktop systems"
   preparing_for: "Teknofest Air Defense Competition — YOLO & Computer Vision"
-  side_projects: "Arduino & Computer Vision experiments"
+  side_projects: "Arduino, Computer Vision & Systems Programming experiments"
   fun_fact: "I enjoy bridging enterprise SAP development with embedded/AI projects"
 ```
 
@@ -35,13 +35,18 @@ kaan_coskun:
 
 **Languages**
 <br>
-<img src="https://skillicons.dev/icons?i=python,java,cpp,c" height="45"/>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,c,ts,js" height="45"/>
 
 **SAP & Enterprise**
 <br>
 <img src="https://img.shields.io/badge/ABAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white"/>
 <img src="https://img.shields.io/badge/SAP%20Fiori-003366?style=for-the-badge&logo=sap&logoColor=white"/>
 <img src="https://img.shields.io/badge/SAPUI5-0FAAFF?style=for-the-badge&logo=sap&logoColor=white"/>
+<img src="https://img.shields.io/badge/SAP%20OData-0070F2?style=for-the-badge&logo=sap&logoColor=white"/>
+
+**Frameworks, Mobile & Databases**
+<br>
+<img src="https://skillicons.dev/icons?i=fastapi,qt,flutter,sqlite,maven" height="45"/>
 
 **Embedded & AI**
 <br>
@@ -61,11 +66,17 @@ kaan_coskun:
 
 | Project | Description | Stack |
 |---|---|---|
-| 🚗 [**car-rental-app**](https://github.com/CoskunKaan1/car-rental-app) | Car rental management system with a desktop GUI | `Python` `PyQt5` |
-| 💰 [**kcm-accounting-software**](https://github.com/CoskunKaan1/kcm-accounting-software) | Accounting software for small businesses | `Python` |
-| 🏥 [**disease-management-system**](https://github.com/CoskunKaan1/disease-management-system) | Patient/disease tracking system | `Java` |
-| 🎮 [**platform-game**](https://github.com/CoskunKaan1/platform-game) | Platform game built from scratch | `Assembly` `Emu8086` |
-| 🀄 [**Basic-Online-Okey-Game**](https://github.com/CoskunKaan1/Basic-Online-Okey-Game) | 4-player online Okey game | `Python` |
+| 💰 [**kcm-accounting-software**](https://github.com/CoskunKaan1/kcm-accounting-software) | Offline-first insurance agency accounting & CRM suite with E2EE Turso sync & Flutter companion app | `Python` `PyQt6` `Flutter` `SQLite` `Turso` |
+| 🔍 [**SourceSniff**](https://github.com/CoskunKaan1/SourceSniff) | Locally hosted code search engine powered by an Inverted Index & FastAPI | `Python` `FastAPI` `Tailwind CSS` |
+| 💳 [**SaaS**](https://github.com/CoskunKaan1/SaaS) | Internal API credit tracking, quota governance & live traffic simulator | `Python` `PySide6` `SQL Server` |
+| 🚚 [**smart-cargo-management-system**](https://github.com/CoskunKaan1/smart-cargo-management-system) | Cargo & logistics desktop system with AVL Tree, dynamic-traffic Dijkstra, H2 & Excel export | `Java` `JavaFX` `H2` `Apache POI` |
+| 🚗 [**car-rental-app**](https://github.com/CoskunKaan1/car-rental-app) | Car rental fleet system with SVG damage inspection, PDF reports & OSRM GPS simulation | `Python` `PyQt5` `Folium` `Matplotlib` |
+| 🏥 [**disease-management-system**](https://github.com/CoskunKaan1/disease-management-system) | Clinical patient & disease tracking with trend charts, prescriptions & PDF export | `Java` `JavaFX` `iTextPDF` |
+| 🌐 [**library-odata-service**](https://github.com/CoskunKaan1/library-odata-service) | SAP Gateway OData CRUD service (`ZKC_LIBRARY_SRV`) backed by 15 custom RFCs | `SAP ABAP` `OData` `SEGW` |
+| 🏦 [**bank-balance-dashboard**](https://github.com/CoskunKaan1/bank-balance-dashboard) | SAP FI split-screen bank balance dashboard with OO ALV & embedded Chart.js | `SAP ABAP` `OO ALV` `Chart.js` |
+| 💱 [**tcmb-exchange-rates-service**](https://github.com/CoskunKaan1/tcmb-exchange-rates-service) | SAP ABAP CBRT (TCMB) XML exchange rate fetcher with SALV & BCS XLS email dispatch | `SAP ABAP` `iXML` `SALV` `BCS` |
+| 🀄 [**Basic-Online-Okey-Game**](https://github.com/CoskunKaan1/Basic-Online-Okey-Game) | Real-time 4-player online Turkish Okey desktop game over TCP sockets | `Python` `PyQt5` `TCP Sockets` |
+| 🦖 [**platform-game**](https://github.com/CoskunKaan1/platform-game) | 16-bit MS-DOS text-mode Dino endless runner with BIOS graphics & PC speaker audio | `x86 Assembly` `Emu8086` |
 
 </div>
 
